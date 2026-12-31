@@ -3,7 +3,7 @@
     "Author": "ellestarfall",
     "Name": "AI Companion",
     "InternalName": "AiCompanion",
-    "AssemblyVersion": "0.72.8.0",
+    "AssemblyVersion": "0.72.9.0",
     "Punchline": "A companion who follows you, talks, and does as she's told. Usually.",
     "Description": "Spawns a companion who follows you around, reacts to your emotes and talks to you by tell. Friends who have the plugin and add each other's codes can see each other's companions.\n\nTalking needs your own AI key (Muse, Groq or Gemini). What you say to her goes to that service. Glamourer and Penumbra are recommended.",
     "ApplicableVersion": "any",
@@ -12,7 +12,7 @@
       "companion"
     ],
     "RepoUrl": "https://github.com/ellestarfall/AiCompanion",
-    "LastUpdate": "1798759359",
+    "LastUpdate": "1798760284",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ellestarfall/AiCompanion/main/latest.zip",
