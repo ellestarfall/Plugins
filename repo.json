@@ -1,0 +1,44 @@
+[
+  {
+    "Author": "ellestarfall",
+    "Name": "AI Companion",
+    "InternalName": "AiCompanion",
+    "AssemblyVersion": "0.72.4.0",
+    "Punchline": "A companion who follows you, talks, and does as she's told. Usually.",
+    "Description": "Spawns a companion who follows you around, reacts to your emotes and talks to you by tell. Friends who have the plugin and add each other's codes can see each other's companions.\n\nTalking needs your own AI key (Muse, Groq or Gemini). What you say to her goes to that service. Glamourer and Penumbra are recommended.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "companion"
+    ],
+    "RepoUrl": "https://github.com/ellestarfall/AiCompanion",
+    "LastUpdate": "1798749939",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/ellestarfall/AiCompanion/main/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/ellestarfall/AiCompanion/main/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/ellestarfall/AiCompanion/main/latest.zip"
+  },
+  {
+    "Author": "ellestarfall",
+    "Name": "Collection",
+    "InternalName": "OutfitCollection",
+    "AssemblyVersion": "0.7.3.0",
+    "Punchline": "A closet for your Penumbra mods.",
+    "Description": "Shows the clothes from all your Penumbra mods by what they are, lets you try them on a copy of yourself, and saves what you picked as a Glamourer outfit whose mods are only on while you wear it.\n\nNeeds Penumbra and Glamourer. Everything stays on your side.",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "penumbra",
+      "glamourer",
+      "outfits"
+    ],
+    "RepoUrl": "https://github.com/ellestarfall/Collection",
+    "LastUpdate": "1798750617",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/ellestarfall/Collection/main/collection.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/ellestarfall/Collection/main/collection.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/ellestarfall/Collection/main/collection.zip"
+  }
+]
