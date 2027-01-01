@@ -23,7 +23,7 @@
     "Author": "ellestarfall",
     "Name": "Collection",
     "InternalName": "OutfitCollection",
-    "AssemblyVersion": "0.7.8.0",
+    "AssemblyVersion": "0.8.0.0",
     "Punchline": "Preview clothing mods and save complete outfits.",
     "Description": "Browse your Penumbra clothing mods by category, preview them on a copy of your character, and save complete outfits to Glamourer. An outfit's mods apply only while you wear it.\n\nRequires Penumbra and Glamourer. All changes are client-side.",
     "ApplicableVersion": "any",
@@ -34,7 +34,7 @@
       "outfits"
     ],
     "RepoUrl": "https://github.com/ellestarfall/Collection",
-    "LastUpdate": "1798756894",
+    "LastUpdate": "1798826721",
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://raw.githubusercontent.com/ellestarfall/Collection/main/collection.zip",
